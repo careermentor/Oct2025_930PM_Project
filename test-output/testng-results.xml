@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-10T23:07:47 IST" name="Default suite" finished-at="2025-11-10T23:08:03 IST" duration-ms="16137">
+    <groups>
+    </groups>
+    <test started-at="2025-11-10T23:07:47 IST" name="Default test" finished-at="2025-11-10T23:08:03 IST" duration-ms="16137">
+      <class name="org.wipro.automation.saucedemo.testcases.SignUpScenario_DDF">
+        <test-method is-config="true" signature="launchBrowser()[pri:0, instance:org.wipro.automation.saucedemo.testcases.SignUpScenario_DDF@702657cc]" started-at="2025-11-10T23:07:47 IST" name="launchBrowser" finished-at="2025-11-10T23:07:51 IST" duration-ms="3351" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchBrowser -->
+        <test-method signature="validate_valid_signup_functionality(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:org.wipro.automation.saucedemo.testcases.SignUpScenario_DDF@702657cc]" started-at="2025-11-10T23:07:51 IST" name="validate_valid_signup_functionality" data-provider="signup" finished-at="2025-11-10T23:07:55 IST" duration-ms="4777" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[John]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Lee]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[2000]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[user1]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[pass1]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validate_valid_signup_functionality -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:org.wipro.automation.saucedemo.testcases.SignUpScenario_DDF@702657cc]" started-at="2025-11-10T23:07:55 IST" name="closeBrowser" finished-at="2025-11-10T23:07:55 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="launchBrowser()[pri:0, instance:org.wipro.automation.saucedemo.testcases.SignUpScenario_DDF@702657cc]" started-at="2025-11-10T23:07:55 IST" name="launchBrowser" finished-at="2025-11-10T23:07:59 IST" duration-ms="3302" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchBrowser -->
+        <test-method signature="validate_valid_signup_functionality(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:org.wipro.automation.saucedemo.testcases.SignUpScenario_DDF@702657cc]" started-at="2025-11-10T23:07:59 IST" name="validate_valid_signup_functionality" data-provider="signup" finished-at="2025-11-10T23:08:03 IST" duration-ms="4647" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[David]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Seo]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[2021]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[user2]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[pass2]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validate_valid_signup_functionality -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:org.wipro.automation.saucedemo.testcases.SignUpScenario_DDF@702657cc]" started-at="2025-11-10T23:08:03 IST" name="closeBrowser" finished-at="2025-11-10T23:08:03 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- org.wipro.automation.saucedemo.testcases.SignUpScenario_DDF -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
